@@ -75,7 +75,9 @@ If I enter your instance’s public IP address on My server, I should now see th
 In nginx Web Server we have virtual hosts concept where we can define details of multiple web sites, similarly in Nginx we have Server blocks means block for each web site, let’s look into the default server block (/etc/nginx/sites-available/default) and then we will create our own site’s server block,
 ![](https://www.linuxtechi.com/wp-content/uploads/2018/09/Default-Server-Block-Nginx.jpg)
 sudo vi /etc/nginx/sites-available/default
-Default-Server-Block-Nginx
+
+
+**Default-Server-Block-Nginx**
 
 Custom Server Block
 Let’s assume I want to create a custom server block for web Server http://35.165.28.237/,

@@ -10,7 +10,7 @@ https://www.youtube.com/watch?v=l_VpA3cmXRg
 https://www.youtube.com/watch?v=kwo0HO6RUmk
 https://www.youtube.com/watch?v=PF0TQkAUoK0
 https://support.plesk.com/hc/en-us/articles/360000471513-How-to-connect-to-Amazon-Lightsail-server-via-SSH-with-a-private-keyhttps://www.linuxtechi.com/install-configure-nginx-ubuntu-18-04-debian-9/
-
+https://www.linuxtechi.com/install-configure-nginx-ubuntu-18-04-debian-9/
 
 
 FOR

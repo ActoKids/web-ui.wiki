@@ -30,7 +30,7 @@ A domain name
 
 Step 1: Create a Lightsail Instance
 Once you sign up with Amazon Lightsail, you can create your first Lightsail Instance.
-
+![](https://hostadvice.com/wp-content/uploads/2018/07/image3-18.png)
 I Click on ‘Create Instance’ to run the first VPS server.
 
 You will be prompted to select an Operating System platform. Linux works well for web servers unless you specifically want to use Microsoft technologies such as asp.net.

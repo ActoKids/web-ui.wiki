@@ -1,0 +1,2 @@
+For this task, I spent the time to do research a lot on reacting. This task I have created a form with all information for updating the event. I create fill out info and start date and end day then you can upload an image with radio button. when you clicked submit you will be on the next page for review information before submitting if you don't like it you can click edit again.  I using material-UI instead of bootstrap to do this task.
+Tis is my demo updating event :  http://actokids-updateevent.s3-website-us-east-1.amazonaws.com/

@@ -7,4 +7,5 @@ working API to fetch data.
 
 ![get event](https://user-images.githubusercontent.com/24612635/53377908-8d0dc900-3918-11e9-89e1-48d397586601.JPG)
 
+**In here, we use Fetch API to fetch data from remote rerver.**
 ![Fetch API](https://user-images.githubusercontent.com/24612635/53389774-716ce780-3945-11e9-96e3-2d06fe7f5f39.JPG)

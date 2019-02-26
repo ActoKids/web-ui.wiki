@@ -6,3 +6,5 @@ We are using dumpy data to display event data since we have not have a
 working API to fetch data. 
 
 ![get event](https://user-images.githubusercontent.com/24612635/53377908-8d0dc900-3918-11e9-89e1-48d397586601.JPG)
+
+![Fetch API](https://user-images.githubusercontent.com/24612635/53389774-716ce780-3945-11e9-96e3-2d06fe7f5f39.JPG)

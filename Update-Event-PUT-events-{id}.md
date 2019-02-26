@@ -1,45 +1,47 @@
 
-we gonna install JSON Server
-Getting started
-Install JSON Server
+> ## we gonna install JSON Server
+> ## Getting started
+> ## Install JSON Server
+> ## npm install -g json-server
+> ## Create a db.json file with some data
 
-npm install -g json-server
-Create a db.json file with some data
-{
-  "values": {
-            "id": "1",
-            "user_name": "phu dinh",
-            "title": "Sport",
-            "activity_type": "Sport",		
-            "description": "hello",
-            "org_name": "zphu",
-            "location_name": "seattle",
-            "location_address": "6473 holly",
-            "contact_name": "phu dinh",
-            "contact_phone": "394-343-3943",
-            "contact_email": "dinhxuan_4393@yahoo.com",
-            "start_date_time": "",
-            "end_date_time": "",
-            "frequency": "",
-            "cost": "",
-            "picture_url": "",
-            "min_age": "",
-            "max_age": "", 
-            "disability_types": "",
-            "approver": ""
+
+`{`
+  `"values": {`
+            `"id": "1",`
+            `"user_name": "phu dinh",`
+            `"title": "Sport",`
+            `"activity_type": "Sport",		`
+            `"description": "hello",`
+            `"org_name": "zphu",`
+            `"location_name": "seattle",`
+            `"location_address": "6473 holly",`
+            `"contact_name": "phu dinh",`
+            `"contact_phone": "394-343-3943",`
+            `"contact_email": "dinhxuan_4393@yahoo.com",`
+            `"start_date_time": "",`
+            `"end_date_time": "",`
+            `"frequency": "",`
+            `"cost": "",`
+            `"picture_url": "",`
+            `"min_age": "",`
+            `"max_age": "", `
+            `"disability_types": "",`
+            `"approver": ""`
            
-           }
-          }
+           `}`
+          `}`
 Start JSON Server
 
 # Json-server --watch db.json
 
-JSON objects are surrounded by curly braces {}.
-JSON objects are written in key/value pairs.
-Keys must be strings, and values must be a valid JSON data type (string, number, object, array, boolean or null).
-Keys and values are separated by a colon.
-Each key/value pair is separated by a comma
-so updateevent.js when writing method: PUT  when I click the submit button then it sends  to json server 
+1. JSON objects are surrounded by curly braces {}.
+1. JSON objects are written in key/value pairs.
+1. Keys must be strings, and values must be a valid JSON data type (string, number, object, array, boolean or null).
+1. Keys and values are separated by a colon.
+1. Each key/value pair is separated by a comma
+
+1. so updateevent.js when writing method: PUT  when I click the submit button then it sends  to json server 
 
 ![665](https://user-images.githubusercontent.com/38090459/53395400-b1889600-3956-11e9-849c-301f60c31bf7.JPG)
 

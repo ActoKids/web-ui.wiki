@@ -1,4 +1,7 @@
-
+This is bucket s3 that we created 
+![screen shot 2019-03-04 at 10 42 02 pm](https://user-images.githubusercontent.com/38090459/53785792-8bbb3e00-3ece-11e9-81c0-2a3396abd2db.png)
+ 
+and now I going to link it to Route 53
 
 Configuring Amazon Route 53 to Route Traffic to a web dev S3 Bucket
 To configure Amazon Route 53 to route traffic to an S3 bucket that is configured to host a static website, perform the following procedure.
@@ -6,9 +9,12 @@ To configure Amazon Route 53 to route traffic to an S3 bucket that is configured
 To route traffic to an S3 bucket
 
 I Sign in to the AWS Management Console and open the Route 53 console at https://console.aws.amazon.com/route53/home?region=us-east-2.
+![screen shot 2019-03-04 at 10 44 17 pm](https://user-images.githubusercontent.com/38090459/53785887-d6d55100-3ece-11e9-935d-b0d10c3ead96.png)
 
 
 In the navigation pane, choose Hosted Zones.
+![screen shot 2019-03-04 at 10 46 02 pm](https://user-images.githubusercontent.com/38090459/53786046-44817d00-3ecf-11e9-942f-b8e12bfb660a.png)
+
 
 Choose the name of the hosted zone that has the domain name that you want to use to route traffic to Web-Dev S3 bucket.
 
@@ -29,6 +35,7 @@ Choose Yes.
 
 Alias Target
 In the S3 website endpoints section of the list, I choose the bucket s3-website.us-east-2.amazonaws.com. that you specified for Name.
+![screen shot 2019-03-04 at 10 48 37 pm](https://user-images.githubusercontent.com/38090459/53786117-80b4dd80-3ecf-11e9-91ac-9105082f55a9.png)
 
 # The Alias Target list includes a bucket only if the bucket meets the following requirements:
 

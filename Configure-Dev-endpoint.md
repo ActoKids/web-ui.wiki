@@ -54,3 +54,6 @@ Choose to Create.
 
 Changes generally propagate to all Route 53 servers within 60 seconds. When propagation is done, you'll be able to route traffic to your S3 bucket by using the name of the alias record that you created in this procedure.
 
+This is what i get when i enter dev endpoint in web browser
+![screen shot 2019-03-04 at 10 50 01 pm](https://user-images.githubusercontent.com/38090459/53786203-ca9dc380-3ecf-11e9-8685-05e7985d0bc1.png)
+

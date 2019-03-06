@@ -1,4 +1,4 @@
-This is bucket s3 that Devops team created for me 
+This is bucket s3 that DevOps team created for me 
 ![screen shot 2019-03-06 at 12 32 19 am](https://user-images.githubusercontent.com/38090459/53866770-2edf8680-3fa7-11e9-9801-6c6d4ac41b52.png)
 
  
@@ -52,9 +52,16 @@ Evaluate Target Health
 Accept the default value of No.
 
 Choose to Create.
+This Show The endpoint link 👍 
+![screen shot 2019-03-06 at 12 38 37 am](https://user-images.githubusercontent.com/38090459/53867131-04da9400-3fa8-11e9-8117-ed8095577480.png)
+
+I uploaded all file from web UI team for testing
+![screen shot 2019-03-06 at 12 40 12 am](https://user-images.githubusercontent.com/38090459/53867211-37848c80-3fa8-11e9-83d9-a1a12e640f3a.png)
+
 
 Changes generally propagate to all Route 53 servers within 60 seconds. When propagation is done, you'll be able to route traffic to your S3 bucket by using the name of the alias record that you created in this procedure.
 
-This is what i get when i enter dev endpoint in web browser
-![screen shot 2019-03-04 at 10 50 01 pm](https://user-images.githubusercontent.com/38090459/53786203-ca9dc380-3ecf-11e9-8685-05e7985d0bc1.png)
+This is what I get when I enter dev endpoint in the web browser
+![screen shot 2019-03-06 at 12 41 34 am](https://user-images.githubusercontent.com/38090459/53867302-66026780-3fa8-11e9-8d70-bb5edeebad27.png)
+
 

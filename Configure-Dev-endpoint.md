@@ -1,4 +1,4 @@
-This is bucket s3 that we created 
+This is bucket s3 that Devops team created for me 
 ![screen shot 2019-03-06 at 12 32 19 am](https://user-images.githubusercontent.com/38090459/53866770-2edf8680-3fa7-11e9-9801-6c6d4ac41b52.png)
 
  

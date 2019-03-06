@@ -36,7 +36,7 @@ Choose Yes.
 
 Alias Target
 In the S3 website endpoints section of the list, I choose the bucket s3-website.us-east-2.amazonaws.com. that you specified for Name.
-![screen shot 2019-03-04 at 10 48 37 pm](https://user-images.githubusercontent.com/38090459/53786117-80b4dd80-3ecf-11e9-91ac-9105082f55a9.png)
+![screen shot 2019-03-06 at 12 36 31 am](https://user-images.githubusercontent.com/38090459/53866997-b4633680-3fa7-11e9-9547-5cc45c7dfc14.png)
 
 # The Alias Target list includes a bucket only if the bucket meets the following requirements:
 

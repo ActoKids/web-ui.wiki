@@ -14,7 +14,7 @@ I Sign in to the AWS Management Console and open the Route 53 console at https:/
 
 
 In the navigation pane, choose Hosted Zones.
-![screen shot 2019-03-04 at 10 46 02 pm](https://user-images.githubusercontent.com/38090459/53786046-44817d00-3ecf-11e9-942f-b8e12bfb660a.png)
+![screen shot 2019-03-06 at 12 35 21 am](https://user-images.githubusercontent.com/38090459/53866915-8aaa0f80-3fa7-11e9-93e1-b774ae298d62.png)
 
 
 Choose the name of the hosted zone that has the domain name that you want to use to route traffic to Web-Dev S3 bucket.

@@ -31,3 +31,6 @@ deploy:
 AWS credentials can be passed in via the access_key_id and secret_access_key parameters. If these are not set, Travis will fall back on the standard AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY environment variables. If you choose to provide parameters, it is recommended that you encrypt your secret access key. One way of doing so is encrypting it with Environmental Variable in Travis itself.
 
 **Note that deploying to S3 only adds files to your bucket, it does not remove them. If you need to remove deprecated files you can do that manually in your Amazon S3 console.**
+
+Default bucket for dev environment in S3 where Travis CI need to deploy: ak-ui-dev-s3
+Default bucket for prod environment in S3 where Travis CI need to deploy: ak-ui-prod-s3

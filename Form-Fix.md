@@ -14,6 +14,7 @@ Here is how the form works:
 The Event Information form, it contain all the information about the event. Such as Title, cost, disability type...
 ![](https://user-images.githubusercontent.com/34496812/54714283-cc8d9680-4b0d-11e9-8acb-4e67d6ef20ba.png)
 The next Page is the Organization Information form, it contain all the information about the organization, and the contact information.
+![](https://user-images.githubusercontent.com/34496812/54728027-771aaf00-4b38-11e9-8db2-a584e74db1a1.png)
 Some new code added to this page. In the continue function, i added some code to handle checkbox of disability type from previous page. Allow user to remove the type from array when they unselect.
 ![](https://user-images.githubusercontent.com/34496812/54714290-cdbec380-4b0d-11e9-9ff4-9d4dc9e246a5.png)
 The next page is the Address& Time Form, it contains the address and time information of the event.
